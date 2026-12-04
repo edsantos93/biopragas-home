@@ -1,0 +1,52 @@
+{
+  "assets/plumbing.webp": {
+    "source": "https://www.pexels.com/photo/plumber-installs-pipe-fittings-6419128/",
+    "author": "Anıl Karakaya",
+    "license": "https://www.pexels.com/license/",
+    "use": "Hero e serviço de desentupimento; imagem ilustrativa de trabalho em tubulação."
+  },
+  "assets/pest.webp": {
+    "source": "https://www.pexels.com/photo/a-person-holding-a-sprayer-4098923/",
+    "author": "Matilda Wormwood",
+    "license": "https://www.pexels.com/license/",
+    "use": "Pessoa com equipamento de proteção; fotografia ilustrativa, não demonstra método ou equipe Bio Pragas."
+  },
+  "assets/technician.webp": {
+    "source": "https://www.pexels.com/photo/handywoman-holding-a-plumbers-wrench-8486975/",
+    "author": "Kindel Media",
+    "license": "https://www.pexels.com/license/",
+    "use": "Profissional em fotografia ilustrativa, não integrante da equipe Bio Pragas."
+  },
+  "assets/interior.webp": {
+    "source": "https://images.unsplash.com/photo-1556912172-45b7abe8b7e1",
+    "license": "https://unsplash.com/license",
+    "use": "Ambiente residencial ilustrativo, não cliente ou trabalho realizado."
+  },
+  "assets/barlow.ttf": {
+    "source": "https://github.com/google/fonts/tree/main/ofl/barlowcondensed",
+    "license": "assets/barlow-OFL.txt"
+  },
+  "assets/manrope.ttf": {
+    "source": "https://github.com/google/fonts/tree/main/ofl/manrope",
+    "license": "assets/manrope-OFL.txt"
+  },
+  "business_content": {
+    "source": "https://www.biopragas.com.br/2021/",
+    "verified_at": "2026-12-04",
+    "evidence": "Auditoria externa prévia: serviços, contatos, endereços e informação de atendimento 24 horas."
+  },
+  "assets/plumbing-mobile.webp": {
+    "source": "https://www.pexels.com/photo/plumber-installs-pipe-fittings-6419128/",
+    "author": "Anıl Karakaya",
+    "license": "https://www.pexels.com/license/",
+    "use": "Hero e serviço de desentupimento; imagem ilustrativa de trabalho em tubulação.",
+    "derivative": "Recorte e compressão responsivos da fotografia original."
+  },
+  "assets/plumbing-card.webp": {
+    "source": "https://www.pexels.com/photo/plumber-installs-pipe-fittings-6419128/",
+    "author": "Anıl Karakaya",
+    "license": "https://www.pexels.com/license/",
+    "use": "Hero e serviço de desentupimento; imagem ilustrativa de trabalho em tubulação.",
+    "derivative": "Recorte e compressão responsivos da fotografia original."
+  }
+}

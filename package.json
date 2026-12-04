@@ -1,0 +1,1 @@
+{"name":"biopragas-home","version":"1.0.0","private":true,"description":"Proposta de nova home Bio Pragas","scripts":{"start":"python -m http.server 4174 --bind 127.0.0.1 --directory dist","check":"node --check dist/app.js"}}
